@@ -1,0 +1,1 @@
+Now that it appears that humbled (Lance) has left the AlienFlight project, I would just like to thank him for all that he gave us. Firstly with the AlienWii and then subsequently the AlienFlight quadcopter flight control boards. We will not forget what you started Lance and we will all endeavor to honour the fine heritage of your dream. It will live on and prosper
